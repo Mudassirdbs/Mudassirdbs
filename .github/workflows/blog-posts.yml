@@ -1,0 +1,25 @@
+name: Latest blog posts
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 1 * * *" # daily, after the contribution graph update
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://mudassirasghar.dev/rss.xml"
+          max_post_count: 5
+          # Leading newline: the action writes right after the START marker
+          template: "$newline- [$title]($url)"
+          disable_html_encoding: true
+          commit_message: "Update latest blog posts"
+          committer_username: "github-actions[bot]"
+          committer_email: "41898282+github-actions[bot]@users.noreply.github.com"

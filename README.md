@@ -1,110 +1,57 @@
-<div align="center">
+[![Visits Badge](https://komarev.com/ghpvc/?username=mudassirdbs&label=Profile%20views&color=red&style=for-the-badge)](https://mudassirasghar.dev)
 
-<table>
-<tr>
-<td valign="top"><img src="./avi-ascii.svg" width="550" alt="ASCII portrait" /></td>
-<td valign="top"><img src="./info-card.svg" width="730" alt="Experience, stack, highlights" /></td>
-</tr>
-</table>
+  <a href="https://mudassirasghar.dev">
+    <img
+      alt="Hi, I'm Mudassir. Full-stack engineer: AI systems, freelance. mudassirasghar.dev"
+      src="./assets/banner.gif"
+      width="100%"
+    />
+  </a>
 
-## Mudassir Asghar
+<h3>I build web apps with Next.js, and fix the technical SEO behind them.</h3>
 
-**I build stuff on the web, mostly with Next.js and too much coffee.**
+- 🎓 Finishing a CS degree at **IUB** in 2027, and co-running [RankIF](https://rankif.agency)
+- 👨‍💻 Selected work → [mudassirasghar.dev/work](https://mudassirasghar.dev/work)
+- 🤝 Taking on freelance projects → [get in touch](https://mudassirasghar.dev/hire-me)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mudassirasghar.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://mudassirasghar.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mudassir--asghar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mudassir-asghar/)
-[![GitHub](https://img.shields.io/badge/GitHub-Mudassirdbs-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mudassirdbs)
+<br/>
 
-<br>
+✍️ &ensp; <b>Latest writing</b>
+<img src="./assets/divider.gif" width="100%" height="4" alt=""><br>
 
-<img src="./contrib-heatmap.svg" width="1300" alt="GitHub contribution graph" />
+<a href="https://typevibe.mudassirasghar.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typevibe-dark.gif" /><img align="right" src="./assets/typevibe-light.gif" width="280" alt="TypeVibe, a typing test with mechanical keyboard sounds. Try the typing test" /></picture></a>
 
-</div>
+<!-- BLOG-POST-LIST:START -->
+- [Building PayPing: Confirming Payments from Bank SMS](https://mudassirasghar.dev/blog/building-payping-confirming-payments-from-bank-sms)
+- [Building FilerPK: From Website to Tax Workflow](https://mudassirasghar.dev/blog/building-filerpk-from-website-to-tax-workflow)
+- [What I'd Tell Myself Before Learning to Code](https://mudassirasghar.dev/blog/what-id-tell-myself-before-learning-to-code)
+- [How I Built My Portfolio with Next.js and Sanity CMS (And What I Learned)](https://mudassirasghar.dev/blog/how-i-built-my-portfolio-with-next-js-and-sanity-cms-and-what-i-learned)
+- [Developer vs. DevOps: Who Does What?](https://mudassirasghar.dev/blog/developer-vs-devops-who-does-what)<!-- BLOG-POST-LIST:END -->
 
----
+[All posts →](https://mudassirasghar.dev/blog)<br clear="right"/>
 
-## 🛠️ Stack
+📊 &ensp; <b>A year of contributions</b>
+<img src="./assets/divider.gif" width="100%" height="4" alt=""><br>
 
-<div align="center">
+<img src="./contrib-heatmap.svg" width="100%" alt="GitHub contributions over the last year" />
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
+<br/>
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+<details>
+  <summary>
+    📈 &ensp; <b>Stats overview</b>
+  </summary>
 
-### Tooling
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+  <img src="./assets/divider.gif" width="100%" height="4" alt=""><br>
 
-</div>
-
----
-
-## 📚 Stuff I've built
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏢 RankIF Agency
-Co-founded this. Full dev + SEO shop for clients in the UK, US, and Middle East.
-
-[Visit →](https://rankif.agency)
-
-</td>
-<td width="50%">
-
-### 💼 Client Ledger
-Open-source billing/ledger dashboard for freelancers who are tired of spreadsheets. React 19 + Supabase.
-
-[Repo →](https://github.com/Mudassirdbs/Client-Ledger)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🖼️ PixelForge
-Image tool that never touches a server — everything runs in your browser, background removal included.
-
-[Try it →](https://pixelforge.mudassirasghar.dev)
-
-</td>
-<td width="50%">
-
-### ⌨️ TypeVibe
-Typing test with real mechanical keyboard sounds. Built it because the others felt dead.
-
-[Try it →](https://typevibe.dev)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎯 Right now
-
-- Rebuilding my portfolio on Next.js 15
-- Messing around with Claude Code, Antigravity, and other AI dev tooling
-- Running client SEO/dev work through RankIF
-- Finishing a CS degree at IUB (2027)
-
----
-
-## 💬 Reach out
-
-<div align="center">
-
-[📧 Email](mailto:contact@mudassirasghar.dev) • [💼 LinkedIn](https://www.linkedin.com/in/mudassir-asghar/) • [🌐 Portfolio](https://mudassirasghar.dev) • [🐙 GitHub](https://github.com/Mudassirdbs)
-
-</div>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Mudassirdbs&langs_count=8&layout=compact&theme=dark&border_radius=10&hide_border=true" />
+      <img width="37%" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Mudassirdbs&langs_count=8&layout=compact&theme=default&border_radius=10&hide_border=true" alt="Most used languages" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Mudassirdbs&theme=dark&hide_border=true&border_radius=10" />
+      <img width="60%" src="https://streak-stats.demolab.com/?user=Mudassirdbs&theme=default&hide_border=true&border_radius=10" alt="Contribution streak" />
+    </picture>
+  </div>
+</details>
